@@ -1,0 +1,16 @@
+digraph G {
+  rankdir=LR;
+  node [shape=circle, style=filled, fillcolor=lightblue];
+  "A";
+  "B";
+  "C";
+  "D";
+  "E";
+  "A" -> "B";
+  "A" -> "D";
+  "B" -> "C";
+  "B" -> "D";
+  "B" -> "E";
+  "C" -> "E";
+  "D" -> "E";
+}
